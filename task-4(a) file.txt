@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<!-- Page information starts here -->
+<head>
+  <title>My Academic Profile</title>
+</head>
+
+<!-- Visible page content starts here -->
+<body>
+  <h1>My Academic Profile</h1>
+  <p>Welcome to my academic profile webpage.</p>
+</body>
+
+</html>
