@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+
+<!-- Head section containing page title and metadata -->
+<head>
+    <meta charset="UTF-8">
+    <meta name="description" content="My personal learning journey in Artificial Intelligence and Technology">
+    <meta name="keywords" content="Artificial Intelligence, AI, Machine Learning, HTML, B.Tech AI & DS">
+    <meta name="author" content="Your Name">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Learning Journey in AI and Technology</title>
+</head>
+
+<!-- Main visible content of the webpage -->
+<body>
+
+    <h1>My Learning Journey in Artificial Intelligence and Technology</h1>
+    <p>
+        Welcome to my webpage.<br>
+        I am currently pursuing a <b>B.Tech in Artificial Intelligence and Data Science</b>, exploring how machines learn and solve real-world problems.
+    </p>
+
+    <hr>
+
+    <h2>How My Interest Began</h2>
+    <p>
+        My curiosity started when I realized how <i>algorithms</i> power everyday applications like voice assistants and recommendation systems.
+        Initially, I used to <del>focus only on memorizing syntax</del> <ins>practice building real coding projects</ins> to understand core concepts better.
+    </p>
+
+    <h2>Core Concepts and Future Goals</h2>
+    <p>
+        Understanding mathematics and data is <strong>essential</strong> for building reliable AI models.
+        Right now, my primary focus is mastering <mark>User Interface Design and Machine Learning</mark> to create <em>human-centered</em> intelligent applications.
+    </p>
+    <p>
+        Whether it is calculating algorithmic complexity like O(n<sup>2</sup>) or working with indexed data variables like x<sub>1</sub> and x<sub>2</sub>, every detail matters.<br>
+        <small>Note: This webpage is created purely using HTML5 fundamentals as part of Lab Sheet 1.</small>
+    </p>
+
+</body>
+</html>
